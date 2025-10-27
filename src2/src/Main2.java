@@ -40,6 +40,51 @@ public class Main2 {
         System.out.println(result4[0][0]);
         System.out.println(result4[1][0]);
         System.out.println(result4[2][0]);
+//PROJEÇÃO 2DX
+        System.out.println("PROJEÇÃO 2DX");
+        Transformations vectorProj2x = new Transformations();
+        double[][] vector5 = {{1}, {2}};
+        double[][] result5 = trans.Projection2DX(vector5);
+        System.out.println(result5[0][0]);
+        System.out.println(result5[1][0]);
+
+        //PROJEÇÃO 2DY
+        System.out.println("PROJEÇÃO 2DY");
+        Transformations vectorProj2y = new Transformations();
+        double[][] vector6 = {{1}, {2}};
+        double[][] result6 = trans.Projection2DY(vector6);
+        System.out.println(result6[0][0]);
+        System.out.println(result6[1][0]);
+
+
+        //PROJEÇÃO 3DX
+        System.out.println("PROJEÇÃO 3DX");
+        Transformations vectorProj3x = new Transformations();
+        double[][] vector7 = {{1}, {2}, {3}};
+        double[][] result7 = trans.Projection3DX(vector7);
+        System.out.println(result7[0][0]);
+        System.out.println(result7[1][0]);
+        System.out.println(result7[2][0]);
+
+
+
+        //PROJEÇÃO 3DY
+        System.out.println("PROJEÇÃO 3DY");
+        Transformations vectorProj3y = new Transformations();
+        double[][] vector8 = {{1}, {2}, {3}};
+        double[][] result8 = trans.Projection3DY(vector8);
+        System.out.println(result8[0][0]);
+        System.out.println(result8[1][0]);
+        System.out.println(result8[2][0]);
+
+        //PROJEÇÃO 3DZ
+        System.out.println("PROJEÇÃO 3DZ");
+        Transformations vectorProj3z = new Transformations();
+        double[][] vector9 = {{1}, {2}, {3}};
+        double[][] result9 = trans.Projection3DZ(vector9);
+        System.out.println(result9[0][0]);
+        System.out.println(result9[1][0]);
+        System.out.println(result9[2][0]);
 
         // CISALHAMENTO 2D
         System.out.println("CISALHAMENTO 2D");
